@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsGothic: string
 {
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:a-arrow-down */
+    case AArrowDown = 'withicons-gothic:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:a-arrow-up */
+    case AArrowUp = 'withicons-gothic:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:a-large-small */
     case ALargeSmall = 'withicons-gothic:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:abacus */
+    case Abacus = 'withicons-gothic:abacus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:accessibility */
     case Accessibility = 'withicons-gothic:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:alarm-clock-off */
     case AlarmClockOff = 'withicons-gothic:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-gothic:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:alert-circle */
     case AlertCircle = 'withicons-gothic:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:angry */
     case Angry = 'withicons-gothic:angry';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ant */
+    case Ant = 'withicons-gothic:ant';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:aperture */
     case Aperture = 'withicons-gothic:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:armchair */
     case Armchair = 'withicons-gothic:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-big-down */
+    case ArrowBigDown = 'withicons-gothic:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-big-left */
+    case ArrowBigLeft = 'withicons-gothic:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-big-right */
+    case ArrowBigRight = 'withicons-gothic:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-big-up */
     case ArrowBigUp = 'withicons-gothic:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-gothic:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-down-up */
+    case ArrowDownUp = 'withicons-gothic:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-left */
     case ArrowLeft = 'withicons-gothic:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-right */
     case ArrowRight = 'withicons-gothic:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-right-left */
+    case ArrowRightLeft = 'withicons-gothic:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-gothic:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-gothic:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:avocado */
+    case Avocado = 'withicons-gothic:avocado';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:award */
     case Award = 'withicons-gothic:award';
 
@@ -298,14 +331,26 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-gothic:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:badge-help */
+    case BadgeHelp = 'withicons-gothic:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:badge-info */
     case BadgeInfo = 'withicons-gothic:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:badge-minus */
+    case BadgeMinus = 'withicons-gothic:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:badge-percent */
     case BadgePercent = 'withicons-gothic:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:badge-plus */
+    case BadgePlus = 'withicons-gothic:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:badge-x */
     case BadgeX = 'withicons-gothic:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:baggage-claim */
+    case BaggageClaim = 'withicons-gothic:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:baguette */
     case Baguette = 'withicons-gothic:baguette';
@@ -327,6 +372,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:banknote */
     case Banknote = 'withicons-gothic:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-gothic:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:barcode */
     case Barcode = 'withicons-gothic:barcode';
@@ -363,6 +411,12 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bed */
     case Bed = 'withicons-gothic:bed';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bed-double */
+    case BedDouble = 'withicons-gothic:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bed-single */
+    case BedSingle = 'withicons-gothic:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bee */
     case Bee = 'withicons-gothic:bee';
@@ -412,11 +466,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:black-cat */
     case BlackCat = 'withicons-gothic:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:blinds */
+    case Blinds = 'withicons-gothic:blinds';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:blocks */
     case Blocks = 'withicons-gothic:blocks';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bluetooth */
     case Bluetooth = 'withicons-gothic:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bluetooth-connected */
+    case BluetoothConnected = 'withicons-gothic:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bluetooth-off */
     case BluetoothOff = 'withicons-gothic:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:book */
     case Book = 'withicons-gothic:book';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:book-heart */
+    case BookHeart = 'withicons-gothic:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:book-marked */
     case BookMarked = 'withicons-gothic:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:boxes */
     case Boxes = 'withicons-gothic:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:boxing-glove */
+    case BoxingGlove = 'withicons-gothic:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:braces */
     case Braces = 'withicons-gothic:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:briefcase-medical */
     case BriefcaseMedical = 'withicons-gothic:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:bring-to-front */
+    case BringToFront = 'withicons-gothic:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:broom */
     case Broom = 'withicons-gothic:broom';
@@ -517,11 +586,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cable */
     case Cable = 'withicons-gothic:cable';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cable-car */
+    case CableCar = 'withicons-gothic:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cactus */
     case Cactus = 'withicons-gothic:cactus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cake */
     case Cake = 'withicons-gothic:cake';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cake-slice */
+    case CakeSlice = 'withicons-gothic:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:calculator */
     case Calculator = 'withicons-gothic:calculator';
@@ -535,8 +610,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:calendar-clock */
     case CalendarClock = 'withicons-gothic:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:calendar-cog */
+    case CalendarCog = 'withicons-gothic:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:calendar-dates */
+    case CalendarDates = 'withicons-gothic:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:calendar-days */
     case CalendarDays = 'withicons-gothic:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:calendar-fold */
+    case CalendarFold = 'withicons-gothic:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:calendar-heart */
     case CalendarHeart = 'withicons-gothic:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:camera-off */
     case CameraOff = 'withicons-gothic:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:camera-plus */
+    case CameraPlus = 'withicons-gothic:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:candy */
     case Candy = 'withicons-gothic:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:car-front */
     case CarFront = 'withicons-gothic:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:caravan */
+    case Caravan = 'withicons-gothic:caravan';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:carrot */
     case Carrot = 'withicons-gothic:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cash-register */
     case CashRegister = 'withicons-gothic:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cassette-tape */
+    case CassetteTape = 'withicons-gothic:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cast */
     case Cast = 'withicons-gothic:cast';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:castle */
+    case Castle = 'withicons-gothic:castle';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cat */
     case Cat = 'withicons-gothic:cat';
@@ -634,6 +730,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-gothic:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-bubble */
+    case ChartBubble = 'withicons-gothic:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-candlestick */
     case ChartCandlestick = 'withicons-gothic:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-gantt */
     case ChartGantt = 'withicons-gothic:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-histogram */
+    case ChartHistogram = 'withicons-gothic:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-line */
     case ChartLine = 'withicons-gothic:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-pie */
     case ChartPie = 'withicons-gothic:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-radar */
+    case ChartRadar = 'withicons-gothic:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-scatter */
     case ChartScatter = 'withicons-gothic:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-spline */
     case ChartSpline = 'withicons-gothic:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-treemap */
+    case ChartTreemap = 'withicons-gothic:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chart-waterfall */
+    case ChartWaterfall = 'withicons-gothic:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:check */
     case Check = 'withicons-gothic:check';
@@ -717,6 +828,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chevrons-up-down */
     case ChevronsUpDown = 'withicons-gothic:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chili */
+    case Chili = 'withicons-gothic:chili';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:chinese-knot */
     case ChineseKnot = 'withicons-gothic:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:clock-check */
     case ClockCheck = 'withicons-gothic:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:clock-plus */
+    case ClockPlus = 'withicons-gothic:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:close */
     case Close = 'withicons-gothic:close';
 
@@ -853,8 +970,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cloud-lightning */
     case CloudLightning = 'withicons-gothic:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cloud-lock */
+    case CloudLock = 'withicons-gothic:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cloud-moon */
     case CloudMoon = 'withicons-gothic:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-gothic:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cloud-off */
     case CloudOff = 'withicons-gothic:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:contact */
     case Contact = 'withicons-gothic:contact';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:contact-round */
+    case ContactRound = 'withicons-gothic:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:contactless */
     case Contactless = 'withicons-gothic:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:copy-check */
     case CopyCheck = 'withicons-gothic:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:copy-plus */
+    case CopyPlus = 'withicons-gothic:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:corner-down-left */
     case CornerDownLeft = 'withicons-gothic:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:corner-up-right */
     case CornerUpRight = 'withicons-gothic:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cow */
+    case Cow = 'withicons-gothic:cow';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:cpu */
     case Cpu = 'withicons-gothic:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:crown */
     case Crown = 'withicons-gothic:crown';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:crutch */
+    case Crutch = 'withicons-gothic:crutch';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:crystal-ball */
     case CrystalBall = 'withicons-gothic:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:dollar-sign */
     case DollarSign = 'withicons-gothic:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:dolphin */
+    case Dolphin = 'withicons-gothic:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:donut */
     case Donut = 'withicons-gothic:donut';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:door-closed */
     case DoorClosed = 'withicons-gothic:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:door-lock */
+    case DoorLock = 'withicons-gothic:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:door-open */
     case DoorOpen = 'withicons-gothic:door-open';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:download */
     case Download = 'withicons-gothic:download';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:drafting-compass */
+    case DraftingCompass = 'withicons-gothic:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:drag-handle */
     case DragHandle = 'withicons-gothic:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:droplet */
     case Droplet = 'withicons-gothic:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:droplet-off */
+    case DropletOff = 'withicons-gothic:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:droplets */
     case Droplets = 'withicons-gothic:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:egg */
     case Egg = 'withicons-gothic:egg';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:egg-fried */
+    case EggFried = 'withicons-gothic:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:elephant */
+    case Elephant = 'withicons-gothic:elephant';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:eraser */
     case Eraser = 'withicons-gothic:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:fence */
     case Fence = 'withicons-gothic:fence';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ferris-wheel */
+    case FerrisWheel = 'withicons-gothic:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file */
     case File = 'withicons-gothic:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-audio */
     case FileAudio = 'withicons-gothic:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-badge */
+    case FileBadge = 'withicons-gothic:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-box */
+    case FileBox = 'withicons-gothic:file-box';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-chart */
     case FileChart = 'withicons-gothic:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-down */
     case FileDown = 'withicons-gothic:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-heart */
+    case FileHeart = 'withicons-gothic:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-image */
     case FileImage = 'withicons-gothic:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-json */
     case FileJson = 'withicons-gothic:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-key */
+    case FileKey = 'withicons-gothic:file-key';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-lock */
     case FileLock = 'withicons-gothic:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-question */
     case FileQuestion = 'withicons-gothic:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-scan */
+    case FileScan = 'withicons-gothic:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-search */
     case FileSearch = 'withicons-gothic:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-signature */
+    case FileSignature = 'withicons-gothic:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-spreadsheet */
     case FileSpreadsheet = 'withicons-gothic:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-symlink */
+    case FileSymlink = 'withicons-gothic:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-terminal */
+    case FileTerminal = 'withicons-gothic:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-text */
     case FileText = 'withicons-gothic:file-text';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-up */
     case FileUp = 'withicons-gothic:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-user */
+    case FileUser = 'withicons-gothic:file-user';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:file-video */
     case FileVideo = 'withicons-gothic:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:fingerprint */
     case Fingerprint = 'withicons-gothic:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:fire-extinguisher */
+    case FireExtinguisher = 'withicons-gothic:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:firecracker */
     case Firecracker = 'withicons-gothic:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:fish */
     case Fish = 'withicons-gothic:fish';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:fishing-rod */
+    case FishingRod = 'withicons-gothic:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:flag */
     case Flag = 'withicons-gothic:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:flask-conical */
     case FlaskConical = 'withicons-gothic:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:flask-round */
+    case FlaskRound = 'withicons-gothic:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:flip-horizontal */
     case FlipHorizontal = 'withicons-gothic:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:flower */
     case Flower = 'withicons-gothic:flower';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:flower-2 */
+    case Flower_2 = 'withicons-gothic:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder */
     case Folder = 'withicons-gothic:folder';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-archive */
+    case FolderArchive = 'withicons-gothic:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-check */
     case FolderCheck = 'withicons-gothic:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-closed */
+    case FolderClosed = 'withicons-gothic:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-code */
+    case FolderCode = 'withicons-gothic:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-cog */
+    case FolderCog = 'withicons-gothic:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-down */
     case FolderDown = 'withicons-gothic:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-git */
+    case FolderGit = 'withicons-gothic:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-heart */
+    case FolderHeart = 'withicons-gothic:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-input */
+    case FolderInput = 'withicons-gothic:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-kanban */
+    case FolderKanban = 'withicons-gothic:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-key */
+    case FolderKey = 'withicons-gothic:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-lock */
     case FolderLock = 'withicons-gothic:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-open */
     case FolderOpen = 'withicons-gothic:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-output */
+    case FolderOutput = 'withicons-gothic:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-pen */
+    case FolderPen = 'withicons-gothic:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-plus */
     case FolderPlus = 'withicons-gothic:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-search */
     case FolderSearch = 'withicons-gothic:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-sync */
+    case FolderSync = 'withicons-gothic:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:folder-tree */
     case FolderTree = 'withicons-gothic:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:footprints */
     case Footprints = 'withicons-gothic:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:forklift */
+    case Forklift = 'withicons-gothic:forklift';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:forward */
     case Forward = 'withicons-gothic:forward';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:french-fries */
+    case FrenchFries = 'withicons-gothic:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:frown */
     case Frown = 'withicons-gothic:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:git-branch-plus */
     case GitBranchPlus = 'withicons-gothic:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:git-cherry-pick */
+    case GitCherryPick = 'withicons-gothic:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:git-commit */
     case GitCommit = 'withicons-gothic:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:grid-2x2 */
     case Grid_2x2 = 'withicons-gothic:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:grid-3x3 */
+    case Grid_3x3 = 'withicons-gothic:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:grip-horizontal */
     case GripHorizontal = 'withicons-gothic:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:gulal */
     case Gulal = 'withicons-gothic:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ham */
+    case Ham = 'withicons-gothic:ham';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hammer */
     case Hammer = 'withicons-gothic:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hand-coins */
     case HandCoins = 'withicons-gothic:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hand-grab */
+    case HandGrab = 'withicons-gothic:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hand-heart */
     case HandHeart = 'withicons-gothic:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hand-helping */
+    case HandHelping = 'withicons-gothic:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hand-metal */
+    case HandMetal = 'withicons-gothic:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hand-sanitizer */
+    case HandSanitizer = 'withicons-gothic:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:handshake */
     case Handshake = 'withicons-gothic:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:heading-3 */
     case Heading_3 = 'withicons-gothic:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:heading-4 */
+    case Heading_4 = 'withicons-gothic:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:headphones */
     case Headphones = 'withicons-gothic:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:history */
     case History = 'withicons-gothic:history';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hockey */
+    case Hockey = 'withicons-gothic:hockey';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:holi-splash */
     case HoliSplash = 'withicons-gothic:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hospital */
     case Hospital = 'withicons-gothic:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hospital-bed */
+    case HospitalBed = 'withicons-gothic:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hot-cocoa */
     case HotCocoa = 'withicons-gothic:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hot-dog */
+    case HotDog = 'withicons-gothic:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:hotel */
     case Hotel = 'withicons-gothic:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ice-cream */
     case IceCream = 'withicons-gothic:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-gothic:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:id-card */
     case IdCard = 'withicons-gothic:id-card';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image */
     case Image = 'withicons-gothic:image';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image-down */
+    case ImageDown = 'withicons-gothic:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image-minus */
+    case ImageMinus = 'withicons-gothic:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image-off */
     case ImageOff = 'withicons-gothic:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image-play */
+    case ImagePlay = 'withicons-gothic:image-play';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image-plus */
     case ImagePlus = 'withicons-gothic:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image-sparkles */
     case ImageSparkles = 'withicons-gothic:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:image-up */
+    case ImageUp = 'withicons-gothic:image-up';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:images */
     case Images = 'withicons-gothic:images';
@@ -1537,6 +1822,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:info-circle */
     case InfoCircle = 'withicons-gothic:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:iron */
+    case Iron = 'withicons-gothic:iron';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:italic */
     case Italic = 'withicons-gothic:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:kanban */
     case Kanban = 'withicons-gothic:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:kayak */
+    case Kayak = 'withicons-gothic:kayak';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:key */
     case Key = 'withicons-gothic:key';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:key-round */
     case KeyRound = 'withicons-gothic:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:key-square */
+    case KeySquare = 'withicons-gothic:key-square';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:keyboard */
     case Keyboard = 'withicons-gothic:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:keyboard-off */
+    case KeyboardOff = 'withicons-gothic:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:kite */
     case Kite = 'withicons-gothic:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:laddoo */
     case Laddoo = 'withicons-gothic:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ladybug */
+    case Ladybug = 'withicons-gothic:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lamp */
     case Lamp = 'withicons-gothic:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lamp-ceiling */
+    case LampCeiling = 'withicons-gothic:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lamp-desk */
     case LampDesk = 'withicons-gothic:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lamp-floor */
+    case LampFloor = 'withicons-gothic:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:landmark */
     case Landmark = 'withicons-gothic:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:layout-list */
     case LayoutList = 'withicons-gothic:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-gothic:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:layout-template */
     case LayoutTemplate = 'withicons-gothic:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:leaf */
     case Leaf = 'withicons-gothic:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:leafy-green */
+    case LeafyGreen = 'withicons-gothic:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:library */
     case Library = 'withicons-gothic:library';
@@ -1623,6 +1935,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lightbulb-off */
     case LightbulbOff = 'withicons-gothic:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lighthouse */
+    case Lighthouse = 'withicons-gothic:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:link */
     case Link = 'withicons-gothic:link';
@@ -1639,6 +1954,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-checks */
     case ListChecks = 'withicons-gothic:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-collapse */
+    case ListCollapse = 'withicons-gothic:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-filter */
     case ListFilter = 'withicons-gothic:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-plus */
     case ListPlus = 'withicons-gothic:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-start */
+    case ListStart = 'withicons-gothic:list-start';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-todo */
     case ListTodo = 'withicons-gothic:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-tree */
     case ListTree = 'withicons-gothic:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-video */
+    case ListVideo = 'withicons-gothic:list-video';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:list-x */
     case ListX = 'withicons-gothic:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:loader-circle */
     case LoaderCircle = 'withicons-gothic:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-gothic:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:locate-fixed */
     case LocateFixed = 'withicons-gothic:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lunar-drum */
     case LunarDrum = 'withicons-gothic:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:lungs */
+    case Lungs = 'withicons-gothic:lungs';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:magnet */
     case Magnet = 'withicons-gothic:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:map-pin-check */
     case MapPinCheck = 'withicons-gothic:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:map-pin-house */
+    case MapPinHouse = 'withicons-gothic:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:map-pin-off */
     case MapPinOff = 'withicons-gothic:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:map-pin-plus */
     case MapPinPlus = 'withicons-gothic:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:map-pinned */
+    case MapPinned = 'withicons-gothic:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:marigold */
     case Marigold = 'withicons-gothic:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:megaphone */
     case Megaphone = 'withicons-gothic:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:megaphone-off */
+    case MegaphoneOff = 'withicons-gothic:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:meh */
     case Meh = 'withicons-gothic:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-circle-more */
     case MessageCircleMore = 'withicons-gothic:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-circle-off */
+    case MessageCircleOff = 'withicons-gothic:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-circle-plus */
     case MessageCirclePlus = 'withicons-gothic:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-circle-question */
     case MessageCircleQuestion = 'withicons-gothic:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-circle-reply */
+    case MessageCircleReply = 'withicons-gothic:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-circle-warning */
+    case MessageCircleWarning = 'withicons-gothic:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-circle-x */
+    case MessageCircleX = 'withicons-gothic:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-square */
     case MessageSquare = 'withicons-gothic:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-square-dot */
     case MessageSquareDot = 'withicons-gothic:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-square-heart */
+    case MessageSquareHeart = 'withicons-gothic:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-square-more */
+    case MessageSquareMore = 'withicons-gothic:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-square-plus */
     case MessageSquarePlus = 'withicons-gothic:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-square-quote */
+    case MessageSquareQuote = 'withicons-gothic:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:message-square-text */
     case MessageSquareText = 'withicons-gothic:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:messages */
     case Messages = 'withicons-gothic:messages';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:messages-square */
+    case MessagesSquare = 'withicons-gothic:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:mic-2 */
+    case Mic_2 = 'withicons-gothic:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:mic-vocal */
     case MicVocal = 'withicons-gothic:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:monitor */
     case Monitor = 'withicons-gothic:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:monitor-check */
+    case MonitorCheck = 'withicons-gothic:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:monitor-off */
     case MonitorOff = 'withicons-gothic:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:monitor-play */
+    case MonitorPlay = 'withicons-gothic:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:monitor-smartphone */
     case MonitorSmartphone = 'withicons-gothic:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:monitor-speaker */
+    case MonitorSpeaker = 'withicons-gothic:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:moon */
     case Moon = 'withicons-gothic:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:move */
     case Move = 'withicons-gothic:move';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:move-diagonal */
+    case MoveDiagonal = 'withicons-gothic:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:mushroom */
     case Mushroom = 'withicons-gothic:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:music-note */
     case MusicNote = 'withicons-gothic:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:music-off */
+    case MusicOff = 'withicons-gothic:music-off';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:navigation */
     case Navigation = 'withicons-gothic:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:octagon-x */
     case OctagonX = 'withicons-gothic:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:octopus */
+    case Octopus = 'withicons-gothic:octopus';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:oven */
     case Oven = 'withicons-gothic:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:package-plus */
     case PackagePlus = 'withicons-gothic:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:package-search */
+    case PackageSearch = 'withicons-gothic:package-search';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:package-x */
     case PackageX = 'withicons-gothic:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:panel-bottom */
     case PanelBottom = 'withicons-gothic:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:panel-left */
+    case PanelLeft = 'withicons-gothic:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:panel-left-close */
     case PanelLeftClose = 'withicons-gothic:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:paw-print */
     case PawPrint = 'withicons-gothic:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:peach */
+    case Peach = 'withicons-gothic:peach';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:peacock-feather */
     case PeacockFeather = 'withicons-gothic:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pear */
+    case Pear = 'withicons-gothic:pear';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pen-line */
     case PenLine = 'withicons-gothic:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pencil */
     case Pencil = 'withicons-gothic:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pencil-off */
+    case PencilOff = 'withicons-gothic:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pencil-ruler */
     case PencilRuler = 'withicons-gothic:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:percent */
     case Percent = 'withicons-gothic:percent';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:person-cycling */
+    case PersonCycling = 'withicons-gothic:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:person-dancing */
+    case PersonDancing = 'withicons-gothic:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:person-running */
     case PersonRunning = 'withicons-gothic:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:person-swimming */
     case PersonSwimming = 'withicons-gothic:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:person-walking */
+    case PersonWalking = 'withicons-gothic:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:phone */
     case Phone = 'withicons-gothic:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:phone-outgoing */
     case PhoneOutgoing = 'withicons-gothic:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:phone-plus */
+    case PhonePlus = 'withicons-gothic:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:piano */
     case Piano = 'withicons-gothic:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pin-off */
     case PinOff = 'withicons-gothic:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pinata */
+    case Pinata = 'withicons-gothic:pinata';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pipette */
     case Pipette = 'withicons-gothic:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:plum-blossom */
     case PlumBlossom = 'withicons-gothic:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:plumbob */
+    case Plumbob = 'withicons-gothic:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:plus */
     case Plus = 'withicons-gothic:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:popcorn */
     case Popcorn = 'withicons-gothic:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:postcard */
+    case Postcard = 'withicons-gothic:postcard';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:potted-plant */
     case PottedPlant = 'withicons-gothic:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:presentation */
     case Presentation = 'withicons-gothic:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:pretzel */
+    case Pretzel = 'withicons-gothic:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:printer */
     case Printer = 'withicons-gothic:printer';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:printer-check */
+    case PrinterCheck = 'withicons-gothic:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:projector */
     case Projector = 'withicons-gothic:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rangoli-pattern */
     case RangoliPattern = 'withicons-gothic:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rat */
+    case Rat = 'withicons-gothic:rat';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:receipt */
     case Receipt = 'withicons-gothic:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:redo */
     case Redo = 'withicons-gothic:redo';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:redo-2 */
+    case Redo_2 = 'withicons-gothic:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:refresh */
     case Refresh = 'withicons-gothic:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rocket */
     case Rocket = 'withicons-gothic:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:roller-coaster */
+    case RollerCoaster = 'withicons-gothic:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rolling-pin */
     case RollingPin = 'withicons-gothic:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rose-bouquet */
     case RoseBouquet = 'withicons-gothic:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rotate-3d */
+    case Rotate_3d = 'withicons-gothic:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rotate-ccw */
     case RotateCcw = 'withicons-gothic:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rss */
     case Rss = 'withicons-gothic:rss';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:rugby */
+    case Rugby = 'withicons-gothic:rugby';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ruler */
     case Ruler = 'withicons-gothic:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:scan-face */
     case ScanFace = 'withicons-gothic:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:scan-line */
+    case ScanLine = 'withicons-gothic:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:scan-qr-code */
+    case ScanQrCode = 'withicons-gothic:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:scan-search */
     case ScanSearch = 'withicons-gothic:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:screen-share */
     case ScreenShare = 'withicons-gothic:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:screen-share-off */
+    case ScreenShareOff = 'withicons-gothic:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:screwdriver */
     case Screwdriver = 'withicons-gothic:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:send-horizontal */
     case SendHorizontal = 'withicons-gothic:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:send-to-back */
+    case SendToBack = 'withicons-gothic:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:server */
     case Server = 'withicons-gothic:server';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:server-cog */
     case ServerCog = 'withicons-gothic:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:server-crash */
+    case ServerCrash = 'withicons-gothic:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:server-off */
     case ServerOff = 'withicons-gothic:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shield-alert */
     case ShieldAlert = 'withicons-gothic:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shield-ban */
+    case ShieldBan = 'withicons-gothic:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shield-check */
     case ShieldCheck = 'withicons-gothic:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-gothic:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shield-half */
     case ShieldHalf = 'withicons-gothic:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shirt */
     case Shirt = 'withicons-gothic:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shoe */
+    case Shoe = 'withicons-gothic:shoe';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shopping-bag */
     case ShoppingBag = 'withicons-gothic:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-gothic:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shopping-cart-x */
+    case ShoppingCartX = 'withicons-gothic:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shovel */
     case Shovel = 'withicons-gothic:shovel';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shower-head */
     case ShowerHead = 'withicons-gothic:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shrimp */
+    case Shrimp = 'withicons-gothic:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:shuffle */
     case Shuffle = 'withicons-gothic:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:signal */
     case Signal = 'withicons-gothic:signal';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:signal-high */
+    case SignalHigh = 'withicons-gothic:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:signal-zero */
+    case SignalZero = 'withicons-gothic:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:signature */
     case Signature = 'withicons-gothic:signature';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:signpost */
     case Signpost = 'withicons-gothic:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:sim-card */
+    case SimCard = 'withicons-gothic:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:siren */
     case Siren = 'withicons-gothic:siren';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:skateboard */
+    case Skateboard = 'withicons-gothic:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:skip-back */
     case SkipBack = 'withicons-gothic:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:sliders */
     case Sliders = 'withicons-gothic:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-gothic:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:smartphone */
     case Smartphone = 'withicons-gothic:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:smartphone-charging */
     case SmartphoneCharging = 'withicons-gothic:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:smartphone-lock */
+    case SmartphoneLock = 'withicons-gothic:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:smartphone-message */
     case SmartphoneMessage = 'withicons-gothic:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:smile-plus */
     case SmilePlus = 'withicons-gothic:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:snail */
+    case Snail = 'withicons-gothic:snail';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:snake */
+    case Snake = 'withicons-gothic:snake';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:snow-globe */
     case SnowGlobe = 'withicons-gothic:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:snowboard */
+    case Snowboard = 'withicons-gothic:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:snowflake */
     case Snowflake = 'withicons-gothic:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:split */
     case Split = 'withicons-gothic:split';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:spray-can */
+    case SprayCan = 'withicons-gothic:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:sprout */
     case Sprout = 'withicons-gothic:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:square-minus */
     case SquareMinus = 'withicons-gothic:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:square-play */
+    case SquarePlay = 'withicons-gothic:square-play';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:square-plus */
     case SquarePlus = 'withicons-gothic:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-gothic:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:square-terminal */
     case SquareTerminal = 'withicons-gothic:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:square-x */
     case SquareX = 'withicons-gothic:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:squirrel */
+    case Squirrel = 'withicons-gothic:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:stamp */
     case Stamp = 'withicons-gothic:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:sun-moon */
     case SunMoon = 'withicons-gothic:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:sun-snow */
+    case SunSnow = 'withicons-gothic:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:sunrise */
     case Sunrise = 'withicons-gothic:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:superscript */
     case Superscript = 'withicons-gothic:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:surfboard */
+    case Surfboard = 'withicons-gothic:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:surprised */
     case Surprised = 'withicons-gothic:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tablet */
     case Tablet = 'withicons-gothic:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tablet-smartphone */
+    case TabletSmartphone = 'withicons-gothic:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:taco */
+    case Taco = 'withicons-gothic:taco';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tag */
     case Tag = 'withicons-gothic:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:text-cursor-input */
     case TextCursorInput = 'withicons-gothic:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:text-quote */
+    case TextQuote = 'withicons-gothic:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:text-search */
     case TextSearch = 'withicons-gothic:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ticket */
     case Ticket = 'withicons-gothic:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ticket-check */
+    case TicketCheck = 'withicons-gothic:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ticket-percent */
     case TicketPercent = 'withicons-gothic:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tickets-plane */
+    case TicketsPlane = 'withicons-gothic:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:timer */
     case Timer = 'withicons-gothic:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:timer-reset */
     case TimerReset = 'withicons-gothic:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:toaster */
+    case Toaster = 'withicons-gothic:toaster';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:toggle */
     case Toggle = 'withicons-gothic:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:toggle-right */
+    case ToggleRight = 'withicons-gothic:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:toilet */
     case Toilet = 'withicons-gothic:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tornado */
     case Tornado = 'withicons-gothic:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tractor */
+    case Tractor = 'withicons-gothic:tractor';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:traffic-cone */
     case TrafficCone = 'withicons-gothic:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:train */
     case Train = 'withicons-gothic:train';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tram-front */
+    case TramFront = 'withicons-gothic:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:trash */
     case Trash = 'withicons-gothic:trash';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:trash-2 */
     case Trash_2 = 'withicons-gothic:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:trash-x */
+    case TrashX = 'withicons-gothic:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tree-deciduous */
     case TreeDeciduous = 'withicons-gothic:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:trending-up */
     case TrendingUp = 'withicons-gothic:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:trending-up-down */
+    case TrendingUpDown = 'withicons-gothic:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:triangle */
     case Triangle = 'withicons-gothic:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:truck */
     case Truck = 'withicons-gothic:truck';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:trumpet */
+    case Trumpet = 'withicons-gothic:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:turtle */
     case Turtle = 'withicons-gothic:turtle';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tv */
     case Tv = 'withicons-gothic:tv';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:tv-minimal */
+    case TvMinimal = 'withicons-gothic:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:type */
     case Type = 'withicons-gothic:type';
@@ -2800,11 +3355,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:umbrella */
     case Umbrella = 'withicons-gothic:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:umbrella-off */
+    case UmbrellaOff = 'withicons-gothic:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:underline */
     case Underline = 'withicons-gothic:underline';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:undo */
     case Undo = 'withicons-gothic:undo';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:undo-2 */
+    case Undo_2 = 'withicons-gothic:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:ungroup */
     case Ungroup = 'withicons-gothic:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:user-heart */
     case UserHeart = 'withicons-gothic:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:user-key */
+    case UserKey = 'withicons-gothic:user-key';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:user-lock */
     case UserLock = 'withicons-gothic:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:user-round */
     case UserRound = 'withicons-gothic:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:user-round-check */
+    case UserRoundCheck = 'withicons-gothic:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:user-round-plus */
+    case UserRoundPlus = 'withicons-gothic:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:user-search */
     case UserSearch = 'withicons-gothic:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:users-round */
     case UsersRound = 'withicons-gothic:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:users-x */
+    case UsersX = 'withicons-gothic:users-x';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:utensils */
     case Utensils = 'withicons-gothic:utensils';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:utensils-crossed */
     case UtensilsCrossed = 'withicons-gothic:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:vacuum */
+    case Vacuum = 'withicons-gothic:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:variable */
     case Variable = 'withicons-gothic:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:video-plus */
     case VideoPlus = 'withicons-gothic:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:violin */
+    case Violin = 'withicons-gothic:violin';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:virus */
     case Virus = 'withicons-gothic:virus';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:voicemail */
     case Voicemail = 'withicons-gothic:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:volcano */
+    case Volcano = 'withicons-gothic:volcano';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:volleyball */
     case Volleyball = 'withicons-gothic:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:vr-headset */
     case VrHeadset = 'withicons-gothic:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:walkie-talkie */
+    case WalkieTalkie = 'withicons-gothic:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:wallet */
     case Wallet = 'withicons-gothic:wallet';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:wallet-cards */
     case WalletCards = 'withicons-gothic:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:wallet-minimal */
+    case WalletMinimal = 'withicons-gothic:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:wand */
     case Wand = 'withicons-gothic:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:water-balloon */
     case WaterBalloon = 'withicons-gothic:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:watermelon */
+    case Watermelon = 'withicons-gothic:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:waves */
     case Waves = 'withicons-gothic:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsGothic: string
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:weight */
     case Weight = 'withicons-gothic:weight';
 
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:whale */
+    case Whale = 'withicons-gothic:whale';
+
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:wheat */
     case Wheat = 'withicons-gothic:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:whistle */
+    case Whistle = 'withicons-gothic:whistle';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:wifi */
     case Wifi = 'withicons-gothic:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsGothic: string
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:workflow */
     case Workflow = 'withicons-gothic:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:worm */
+    case Worm = 'withicons-gothic:worm';
 
     /** @see https://icones.js.org/collection/withicons-gothic?icon=withicons-gothic:worried */
     case Worried = 'withicons-gothic:worried';
